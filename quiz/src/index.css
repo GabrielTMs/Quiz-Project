@@ -11,4 +11,5 @@ body {
     align-items: center;
     align-content: center;
     background-color: var(--corBackground);
+    font-family: 'FontCode',Arial, Helvetica, sans-serif;
 }

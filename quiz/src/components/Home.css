@@ -1,3 +1,44 @@
 #ImagemHome {
     width: 100%;
+    max-width: 500px;
 }
+
+#homeCamp {
+    display: flex;
+    width: 100%;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 29px;
+}
+
+@font-face {
+    font-family: 'FontCode';
+    src: url('../Font/GoogleSansCode-VariableFont_MONO\,wght.ttf') format('truetype');
+}
+
+h2.subtituloHome {
+    font-size: 2em;
+    color: #fff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+    font-weight: 400;
+}
+
+p.pHome {
+    font-size: 1.3em;
+    color: var(--corWords);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.678);
+}
+
+button.btnBegin {
+    background-image: linear-gradient(to top, #9d32db, #b95cf0);
+    color: #fff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.356);
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.253);
+    border: none;
+    padding: 6px;
+    border-radius: 4px;
+    font-family: 'FontCode',Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.3em;
+}
+

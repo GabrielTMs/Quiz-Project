@@ -5,8 +5,8 @@ import Home from "./components/Home.jsx"
 function App() {
 
   return (
-    <div>
-      <h1>Quiz de linguagem</h1>
+    <div className='campoContent'>
+      <h1 className='welcomeTitle'>Quiz de linguagem</h1>
       <Home/>
     </div>
   )

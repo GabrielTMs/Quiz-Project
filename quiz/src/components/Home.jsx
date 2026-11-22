@@ -6,8 +6,9 @@ import HomeSvg from "../img/quiz.svg"
 const Home = () => {
   return (
     <div id="homeCamp">
-        <h2>Seja bem-vindo</h2>
-        <p>Clique no botão abaixo para começar:</p>
+        <h2 className="subtituloHome">Seja bem-vindo</h2>
+        <p className="pHome">Clique no botão abaixo para começar:</p>
+        <button className="btnBegin">Começar</button>
         <img src={HomeSvg} alt="Imagem Home" id="ImagemHome" />
     </div>
   )
