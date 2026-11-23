@@ -38,7 +38,20 @@ button.btnBegin {
     padding: 6px;
     border-radius: 4px;
     font-family: 'FontCode',Arial, Helvetica, sans-serif;
-    font-weight: 600;
+    font-weight: 510;
     font-size: 1.3em;
+    transition: .2s;
+    transition-timing-function: ease;
+    cursor: pointer;
 }
 
+button.btnBegin:hover {
+    background-image: linear-gradient(to top, #7fd9e9, #32a5db);
+
+}
+
+button.btnBegin:active {
+    background-image: none;
+    background-color: #eeeeee;
+    transition: .1s;
+}
