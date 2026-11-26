@@ -19,15 +19,13 @@ const Home = () => {
   // Abaixo com o quizState é basicamente a mesma ideia de quando utilizamos o useState, então o quizState pega os valores e o dispatch altera os valores
 
   const [quizState, dispatch] = useContext(QuizContext);
-  
-  console.log(quizState)
 
   return (
     <div id="homeCamp">
         <h2 className="subtituloHome">Seja bem-vindo</h2>
         <p className="pHome">Clique no botão abaixo para começar:</p>
 
-        <button className="btnBegin" onClick={() => dispatch({type: "key_teste"})}>Começar</button>
+        <button className="btnBegin" onClick={() => dispatch({tipo: "key_teste"})}>Começar</button>
 
         <img src={HomeSvg} alt="Imagem Home" id="ImagemHome" />
     </div>

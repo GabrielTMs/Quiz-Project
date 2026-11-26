@@ -8,19 +8,34 @@ import dados from "../../data/dados";
 
 const estagiosQuiz = ["Comeco", "Meio", "Fim"]
 
+// Abaixo depois de estagio tem o item dados, que é importado da pasta dados.js que tem dentro os itens(que são as perguntas)
+
 const estagioAtual = {
     estagio: estagiosQuiz[0],
-    dados
+    dados,
+    perguntaAtual: 0,
 }
 
 
-const mudandoEstagios = (acao, estagioAtual) => {
-    switch(acao.tipo) {
+const mudandoEstagios = (state, mudandoState) => {
+    switch(mudandoState.tipo) {
         case "key_teste":
-        return estagioAtual;
+        return {
+            ...state,
+            estagio: estagiosQuiz[1]
+        };
+
+        case "reordenandoPerguntas":
+            const reordenando = dados.sort(() => {
+                return Math.random() - 0.5;
+            })
+            return {
+                ...state,
+                dados: reordenando,
+            };
 
         default:
-            return estagioAtual;
+            return state;
     }
 }
 
