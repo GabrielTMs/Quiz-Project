@@ -23,3 +23,30 @@ div.campoContent {
     padding: 20px 10px 0px 10px;
     border-radius: 8px;
 }
+
+button.btnBegin {
+    background-image: linear-gradient(to top, #9d32db, #b95cf0);
+    color: #fff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.356);
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.253);
+    padding: 6px;
+    border-radius: 7px;
+    font-family: 'FontCode',Arial, Helvetica, sans-serif;
+    font-weight: 510;
+    font-size: 1.3em;
+    transition: .2s;
+    transition-timing-function: ease;
+    cursor: pointer;
+    border: 1px solid #ffffff6e;
+}
+
+button.btnBegin:hover {
+    background-image: linear-gradient(to top, #7fd9e9, #32a5db);
+
+}
+
+button.btnBegin:active {
+    background-image: none;
+    background-color: #eeeeee;
+    transition: .1s;
+}
