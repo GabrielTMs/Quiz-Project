@@ -34,6 +34,15 @@ const mudandoEstagios = (state, mudandoState) => {
                 dados: reordenando,
             };
 
+        case "mudandoQuestion":
+            const avancando = state.perguntaAtual + 1;
+            let fimJogo = false;
+            
+            return {
+                ...state,
+                perguntaAtual: avancando
+            }
+
         default:
             return state;
     }

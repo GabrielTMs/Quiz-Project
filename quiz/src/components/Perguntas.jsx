@@ -13,10 +13,10 @@ const Perguntas = () => {
         <p className="optionsWord">Opções:</p>
 
         <div className="questions">
-          <p className="optionsWord">Length</p>
+          <p className="optionsWord">Resposta 1</p>
         </div>
 
-        <button className="btnBegin">Começar</button>
+        <button className="btnBegin" onClick={() => dispatch({tipo: "mudandoQuestion"})}>Começar</button>
     </div>
   )
 }
