@@ -14,6 +14,7 @@ const estagioAtual = {
     estagio: estagiosQuiz[0],
     dados,
     perguntaAtual: 0,
+    pontuacao: 0,
 }
 
 
@@ -37,11 +38,20 @@ const mudandoEstagios = (state, mudandoState) => {
         case "mudandoQuestion":
             const avancando = state.perguntaAtual + 1;
             let fimJogo = false;
+
+            if(!dados[avancando]) {
+                fimJogo = true;
+            }
             
             return {
                 ...state,
-                perguntaAtual: avancando
+                perguntaAtual: avancando,
+                estagio: fimJogo ? estagiosQuiz[2] : state.estagio
             }
+
+        case "FimJogo":
+            
+            return estagioAtual;
 
         default:
             return state;

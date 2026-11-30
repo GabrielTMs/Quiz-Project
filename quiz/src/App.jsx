@@ -4,6 +4,8 @@ import Home from "./components/Home.jsx"
 
 import Perguntas from './components/Perguntas.jsx'
 
+import Fim from "./components/Fim.jsx"
+
 import { QuizContext } from './context/quiz.jsx';
 import { useContext, useEffect } from 'react';
 
@@ -23,6 +25,7 @@ function App() {
       <h1 className='welcomeTitle'>Quiz de linguagem</h1>
       {quizState.estagio === "Comeco" && <Home/>}
       {quizState.estagio === "Meio" && <Perguntas/>}
+      {quizState.estagio === "Fim" && <Fim/>}
     </div>
   )
 }

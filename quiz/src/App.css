@@ -15,12 +15,13 @@ h1.welcomeTitle {
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.527);
     margin-bottom: 19px;
     padding-bottom: 10px;
+    text-align: center;
 }
 
 div.campoContent {
     background-color: #4f2f6d79;
     border: 2px solid var(--corWords);
-    padding: 20px 10px 0px 10px;
+    padding: 20px 22px 0px 22px;
     border-radius: 8px;
 }
 
