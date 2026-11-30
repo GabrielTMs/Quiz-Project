@@ -5,10 +5,14 @@ import "./Perguntas.css"
 const Perguntas = () => {
     const [quizState, dispatch] = useContext(QuizContext);
 
+    // Abaixo a variável perguntaSelecionada é a que associa o número do item perguntaAtual, ao item question (ás perguntas) e quando clicar no button com dispatch("mudandoQuestion"), o mudandoQuestion é um case no quiz.jsx que fará uma soma de +1 toda vez que clicar naquele button e pelo fato de perguntaAtual estar associada ao item dados que é o arquivo coms as perguntas e opções que são carregadas no arquivo quiz.jsx e como colocamos a variável (perguntaSelecionada) que associa os números do item perguntaAtual com o arquivo dados e colocamos o nome da variável .question (perguntaSelecionada.question), isso fará com que escolha as perguntas em numeração (Pois, lembrando, que os itens de uma array podem ser percorridos de forma numérica)
+
     const perguntaSelecionada = quizState.dados[quizState.perguntaAtual]
   return (
     <div id="perguntasCamp">
+
         <p className="etapaNumber">Pergunta {quizState.perguntaAtual + 1} de {quizState.dados.length}</p>
+
         <h3 className="subtitulo">{perguntaSelecionada.question}</h3>
         <p className="optionsWord">Opções:</p>
 
