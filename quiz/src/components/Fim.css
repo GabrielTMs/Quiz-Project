@@ -18,3 +18,7 @@ p.pontuacao {
     font-size: 1.5em;
     color: var(--corWords);
 }
+
+p.extraSpace {
+    margin-bottom: 12px;
+}

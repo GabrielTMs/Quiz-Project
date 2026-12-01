@@ -1,0 +1,15 @@
+div#respostasCamp {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+p.opcaoWord {
+    background-color: #4d1e7a73;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+}

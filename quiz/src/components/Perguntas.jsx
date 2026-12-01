@@ -2,6 +2,8 @@ import { QuizContext } from "../context/quiz";
 import { useContext } from "react";
 import "./Perguntas.css"
 
+import Option from './Option.jsx';
+
 const Perguntas = () => {
     const [quizState, dispatch] = useContext(QuizContext);
 
@@ -17,7 +19,9 @@ const Perguntas = () => {
         <p className="optionsWord">Opções:</p>
 
         <div className="questions">
-          <p className="optionsWord">Resposta 1</p>
+          {perguntaSelecionada.options.map((opcao) => (
+            <Option opcao={opcao} key={opcao}/>
+          ))}
         </div>
 
         <button className="btnBegin" onClick={() => dispatch({tipo: "mudandoQuestion"})}>Começar</button>
