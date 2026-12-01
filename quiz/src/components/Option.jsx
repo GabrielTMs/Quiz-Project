@@ -1,6 +1,6 @@
 import "./Option.css"
 
-const Option = (opcao) => {
+const Option = ({opcao}) => {
   return (
     <div id="respostasCamp">
         <p className="optionsWord opcaoWord">{opcao}</p>

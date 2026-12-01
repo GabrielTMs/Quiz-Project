@@ -9,7 +9,24 @@ div#respostasCamp {
 
 p.opcaoWord {
     background-color: #4d1e7a73;
-    width: 100%;
     text-align: center;
+    width: 100%;
+    max-width: 500px;
     padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 2px solid #a057e473;
+    cursor: pointer;
+    transition: .4s;
+}
+
+p.opcaoWord:hover {
+    border: 2px solid #eddcfdda;
+    box-shadow: inset 0px 0px 9px #c699f169;
+}
+
+p.opcaoWord:active {
+    background-color: #a879d3;
+    transition: .2s;
 }

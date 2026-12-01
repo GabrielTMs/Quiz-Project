@@ -24,7 +24,7 @@ const Perguntas = () => {
           ))}
         </div>
 
-        <button className="btnBegin" onClick={() => dispatch({tipo: "mudandoQuestion"})}>Começar</button>
+        <button className="btnBegin" onClick={() => dispatch({tipo: "mudandoQuestion"})}>Continuar</button>
     </div>
   )
 }

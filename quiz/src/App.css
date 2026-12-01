@@ -35,7 +35,7 @@ button.btnBegin {
     font-family: 'FontCode',Arial, Helvetica, sans-serif;
     font-weight: 510;
     font-size: 1.3em;
-    transition: .2s;
+    transition: .4s;
     transition-timing-function: ease;
     cursor: pointer;
     border: 1px solid #ffffff6e;
