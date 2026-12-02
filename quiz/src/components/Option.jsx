@@ -1,9 +1,9 @@
 import "./Option.css"
 
-const Option = ({opcao}) => {
+const Option = ({opcao, selectAnswer, resposta}) => {
   return (
     <div id="respostasCamp">
-        <p className="optionsWord opcaoWord">{opcao}</p>
+        <p className="optionsWord opcaoWord" onClick = {() => selectAnswer()}>{opcao}</p>
     </div>
   )
 }
