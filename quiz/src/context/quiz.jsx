@@ -15,6 +15,7 @@ const estagioAtual = {
     dados,
     perguntaAtual: 0,
     pontuacao: 0,
+    answerSelected: false,
 }
 
 
