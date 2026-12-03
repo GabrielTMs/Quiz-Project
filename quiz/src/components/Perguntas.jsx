@@ -13,8 +13,8 @@ const Perguntas = () => {
 
     // Função abaixo para resposta selecionada no arquivo option que é onde aparecem as respostas
 
-    const selectFunction = () => {
-      console.log("teste")
+    const selectFunction = (opcao) => {
+      console.log(opcao)
     }
   return (
     <div id="perguntasCamp">
@@ -28,7 +28,7 @@ const Perguntas = () => {
 
         <div className="questions">
           {perguntaSelecionada.options.map((opcao) => (
-            <Option opcao={opcao} key={opcao} resposta= {perguntaSelecionada.answer} selectAnswer= {() => selectFunction()}/>
+            <Option opcao={opcao} key={opcao} resposta= {perguntaSelecionada.answer} selectAnswer= {() => selectFunction(opcao)}/>
           ))}
         </div>
 
