@@ -54,6 +54,27 @@ const mudandoEstagios = (state, mudandoState) => {
             
             return estagioAtual;
 
+    // O case Checagem_resposta é para funcionar e linkar o answer com o item do option clicado e então o let respostaCorreta serve para não apenas aumentar a pontuacao de 1 em 1 mas para também dar true para o answerSelected, para assim que der true mostrar o button de continuar no perguntas.jsx
+
+        case "Checagem_resposta":
+            console.log(mudandoState)
+
+            // if state.aswerSelected é pra não contar cliques repetidos
+
+            if(state.answerSelected) return state
+
+            const checkAnswer = mudandoState.check.answer;
+            const respostaSelected = mudandoState.check.opcao;
+            let respostaCorreta = 0
+
+            if(checkAnswer === respostaSelected) respostaCorreta = 1;
+
+             return {
+                ...state,
+                pontuacao: state.pontuacao + respostaCorreta,
+                answerSelected: true
+             }
+
         default:
             return state;
     }

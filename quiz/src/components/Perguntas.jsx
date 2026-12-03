@@ -15,6 +15,10 @@ const Perguntas = () => {
 
     const selectFunction = (opcao) => {
       console.log(opcao)
+      dispatch({
+        tipo: "Checagem_resposta",
+        check: {answer: perguntaSelecionada.answer, opcao}
+      });
     }
   return (
     <div id="perguntasCamp">
@@ -28,7 +32,12 @@ const Perguntas = () => {
 
         <div className="questions">
           {perguntaSelecionada.options.map((opcao) => (
-            <Option opcao={opcao} key={opcao} resposta= {perguntaSelecionada.answer} selectAnswer= {() => selectFunction(opcao)}/>
+            <Option 
+            opcao={opcao} 
+            key={opcao} 
+            resposta= {perguntaSelecionada.answer} 
+            selectAnswer= {() => selectFunction(opcao)}
+            />
           ))}
         </div>
 
