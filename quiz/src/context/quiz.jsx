@@ -47,7 +47,8 @@ const mudandoEstagios = (state, mudandoState) => {
             return {
                 ...state,
                 perguntaAtual: avancando,
-                estagio: fimJogo ? estagiosQuiz[2] : state.estagio
+                estagio: fimJogo ? estagiosQuiz[2] : state.estagio,
+                answerSelected: false
             }
 
         case "FimJogo":

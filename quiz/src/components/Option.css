@@ -30,3 +30,33 @@ p.opcaoWord:active {
     background-color: #a879d3;
     transition: .2s;
 }
+
+p.correto {
+    background-color: #267a1eaf;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 2px solid #68e457d3;
+    box-shadow: inset 0px 0px 9px #a0f19969;
+    cursor: pointer;
+    transition: .4s;
+}
+
+p.errado {
+    background-color: #9c483d73;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 2px solid #b44638;
+    box-shadow: inset 0px 0px 9px #9c483d93;
+    cursor: pointer;
+    transition: .4s;
+}
